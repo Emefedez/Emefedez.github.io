@@ -1,6 +1,6 @@
 ---
 title: "NoteComplete"
-repo_url: "https://emefedez.github.io/NoteComplete/"
+repo_url: "https://github.com/Emefedez/NoteComplete/"
 logo: "https://github.com/Emefedez/NoteComplete/raw/main/docs/images/banner.svg"
 category: "Academic Tools"
 category_short: "Academic Tools"
@@ -13,7 +13,7 @@ tags:
   - "WebAssembly"
 ---
 
-A reader and editor for `.noteful`, `.goodnotes`, `.ntb` and other note-taking formats that runs entirely on your or computer and conserves most of its feature set on the web and phones. You can use local files or connect to online platforms to access your notes. 
+A reader and editor for `.noteful`, `.goodnotes`, `.ntb` and other note-taking formats that runs entirely on your or computer and conserves most of its feature set on the web and phones. You can use local files or connect to online platforms to access your notes. You can try the [Website](https://emefedez.github.io/NoteComplete/) before installing the program!
 
 Audio-to-text, OCR, automatic-quizzes, simplified chinese typing alongside character stroke drawing, and many more are some of the utilities this tool adds over Noteful.
 
